@@ -1,7 +1,61 @@
 {
-  "generated_at": "2026-12-08T16:07:46+00:00",
+  "generated_at": "2026-12-09T01:59:03+00:00",
   "all_listings_count": 73,
   "matches": [
+    {
+      "source": "mubawab",
+      "source_name": "Mubawab Casablanca",
+      "source_page": "https://www.mubawab.ma/fr/st/casablanca/appartements-a-vendre",
+      "url": "https://www.mubawab.ma/fr/a/8448887/bel-appartement-%C3%A0-vendre-%C3%A0-les-princesses-1-chambre-chemin%C3%A9e-et-climatisation",
+      "title": "Bel appartement à vendre à Les princesses. 1 chambre. Chemin...",
+      "price_mad": 930000,
+      "surface_m2": 40,
+      "location_text": "Les princesses, Casablanca",
+      "area_guess": "Les Princesses",
+      "rooms_label": "1",
+      "bedrooms_label": "1",
+      "bathrooms_label": "1",
+      "age_label": "",
+      "summary": "930 000 DH Bel appartement à vendre à Les princesses. 1 chambre. Chemin... Les princesses, Casablanca 40m² 1 Pièce 1 Ch. 1 Salle de bain Garage Ascenseur Concierge Façade extérieure Salon européen Antenne parabolique...",
+      "rank_in_source": 21,
+      "source_listing_id": "8448887",
+      "image_url": "listing-thumbs/mubawab-8448887-01-51fb46a7ae5d.avif",
+      "image_urls": [
+        "listing-thumbs/mubawab-8448887-01-51fb46a7ae5d.avif",
+        "listing-thumbs/mubawab-8448887-02-8c127623447f.avif",
+        "listing-thumbs/mubawab-8448887-03-88d41d00e718.avif",
+        "listing-thumbs/mubawab-8448887-04-936ef72a412d.avif",
+        "listing-thumbs/mubawab-8448887-05-f2f3b784283f.avif",
+        "listing-thumbs/mubawab-8448887-06-6503c6546749.avif",
+        "listing-thumbs/mubawab-8448887-07-5d1cc032ba9e.avif",
+        "listing-thumbs/mubawab-8448887-08-0c10efd7ce48.avif",
+        "listing-thumbs/mubawab-8448887-09-dd97d42ccb24.avif",
+        "listing-thumbs/mubawab-8448887-10-f4b9ecf42231.avif",
+        "listing-thumbs/mubawab-8448887-11-d01ae3c20144.avif",
+        "listing-thumbs/mubawab-8448887-12-db13b448e22b.avif",
+        "listing-thumbs/mubawab-8448887-13-eb80d3dc6168.avif"
+      ],
+      "photo_count": 13,
+      "amenity_keys": [
+        "elevator",
+        "parking",
+        "concierge"
+      ],
+      "published_at_ts": null,
+      "is_new": false,
+      "first_seen_at": "2026-12-04T09:51:39+00:00",
+      "price_label": "930 000 DH",
+      "surface_label": "40 m2",
+      "source_label": "Mubawab",
+      "area_anchor": "area-les-princesses",
+      "published_label": "",
+      "amenity_labels": [
+        "Ascenseur",
+        "Parking",
+        "Concierge"
+      ],
+      "default_sort_index": 0
+    },
     {
       "source": "mubawab",
       "source_name": "Mubawab Casablanca",
@@ -17,7 +71,7 @@
       "bathrooms_label": "1",
       "age_label": "",
       "summary": "375 000 DH Vend appartement à Oulfa. 2 belles chambres. Porte blindée... Oulfa, Casablanca 52m² 3 Pièces 2 Chambres 1 Salle de bain Terrasse Concierge Façade extérieure Salon Marocain Antenne parabolique Sécurité Port...",
-      "rank_in_source": 30,
+      "rank_in_source": 29,
       "source_listing_id": "8386669",
       "image_url": "listing-thumbs/mubawab-8386669-01-aaf9d8cacd3c.avif",
       "image_urls": [
@@ -51,7 +105,7 @@
         "Terrasse",
         "Concierge"
       ],
-      "default_sort_index": 0
+      "default_sort_index": 1
     }
   ],
   "new_matches": [],
