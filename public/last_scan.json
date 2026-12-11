@@ -1,59 +1,7 @@
 {
-  "generated_at": "2026-12-10T21:08:37+00:00",
+  "generated_at": "2026-12-11T10:59:29+00:00",
   "all_listings_count": 73,
-  "matches": [
-    {
-      "source": "mubawab",
-      "source_name": "Mubawab Casablanca",
-      "source_page": "https://www.mubawab.ma/fr/st/casablanca/appartements-a-vendre",
-      "url": "https://www.mubawab.ma/fr/a/8386669/vend-appartement-%C3%A0-oulfa-2-belles-chambres-porte-blind%C3%A9e-s%C3%A9curit%C3%A9",
-      "title": "Vend appartement à Oulfa. 2 belles chambres. Porte blindée...",
-      "price_mad": 375000,
-      "surface_m2": 52,
-      "location_text": "Oulfa, Casablanca",
-      "area_guess": "El Oulfa",
-      "rooms_label": "3",
-      "bedrooms_label": "2",
-      "bathrooms_label": "1",
-      "age_label": "",
-      "summary": "375 000 DH Vend appartement à Oulfa. 2 belles chambres. Porte blindée... Oulfa, Casablanca 52m² 3 Pièces 2 Chambres 1 Salle de bain Terrasse Concierge Façade extérieure Salon Marocain Antenne parabolique Sécurité Port...",
-      "rank_in_source": 31,
-      "source_listing_id": "8386669",
-      "image_url": "listing-thumbs/mubawab-8386669-01-aaf9d8cacd3c.avif",
-      "image_urls": [
-        "listing-thumbs/mubawab-8386669-01-aaf9d8cacd3c.avif",
-        "listing-thumbs/mubawab-8386669-02-4c0b512bf077.avif",
-        "listing-thumbs/mubawab-8386669-03-d72bc5b0d5bf.avif",
-        "listing-thumbs/mubawab-8386669-04-78e554918b65.avif",
-        "listing-thumbs/mubawab-8386669-05-6e713ce1fc5e.avif",
-        "listing-thumbs/mubawab-8386669-06-d34c65493053.avif",
-        "listing-thumbs/mubawab-8386669-07-b932cfd49690.avif",
-        "listing-thumbs/mubawab-8386669-08-6472efd07301.avif",
-        "listing-thumbs/mubawab-8386669-09-053bdf633672.avif",
-        "listing-thumbs/mubawab-8386669-10-0d5b5e871b16.avif",
-        "listing-thumbs/mubawab-8386669-11-980b6f960d75.avif",
-        "listing-thumbs/mubawab-8386669-12-207ad4259f20.avif"
-      ],
-      "photo_count": 12,
-      "amenity_keys": [
-        "terrace",
-        "concierge"
-      ],
-      "published_at_ts": null,
-      "is_new": false,
-      "first_seen_at": "2026-12-07T15:58:11+00:00",
-      "price_label": "375 000 DH",
-      "surface_label": "52 m2",
-      "source_label": "Mubawab",
-      "area_anchor": "area-el-oulfa",
-      "published_label": "",
-      "amenity_labels": [
-        "Terrasse",
-        "Concierge"
-      ],
-      "default_sort_index": 0
-    }
-  ],
+  "matches": [],
   "new_matches": [],
   "bootstrapped": false
 }
