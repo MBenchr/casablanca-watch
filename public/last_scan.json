@@ -1,7 +1,57 @@
 {
-  "generated_at": "2026-12-16T04:49:51+00:00",
+  "generated_at": "2026-12-16T15:44:18+00:00",
   "all_listings_count": 73,
   "matches": [
+    {
+      "source": "mubawab",
+      "source_name": "Mubawab Casablanca",
+      "source_page": "https://www.mubawab.ma/fr/st/casablanca/appartements-a-vendre",
+      "url": "https://www.mubawab.ma/fr/a/8457638/superbe-appartement-%C3%A0-vendre-%C3%A0-ma%C3%A2rif-superficie-34-m%C2%B2-porte-blind%C3%A9e-et-parabole",
+      "title": "Superbe appartement à vendre à Maârif. Superficie 34 m². Por...",
+      "price_mad": 830000,
+      "surface_m2": 34,
+      "location_text": "Maârif, Casablanca",
+      "area_guess": "Maarif",
+      "rooms_label": "1",
+      "bedrooms_label": "1",
+      "bathrooms_label": "1",
+      "age_label": "",
+      "summary": "830 000 DH Superbe appartement à vendre à Maârif. Superficie 34 m². Por... Maârif, Casablanca 34m² 1 Pièce 1 Ch. 1 Salle de bain Jardin Terrasse Garage Ascenseur Concierge Chambre rangement Façade extérieure Salon eur...",
+      "rank_in_source": 20,
+      "source_listing_id": "8457638",
+      "image_url": "listing-thumbs/mubawab-8457638-01-f4424ab801bb.avif",
+      "image_urls": [
+        "listing-thumbs/mubawab-8457638-01-f4424ab801bb.avif",
+        "listing-thumbs/mubawab-8457638-02-ba6023cb694d.avif",
+        "listing-thumbs/mubawab-8457638-03-ecaada081df9.avif",
+        "listing-thumbs/mubawab-8457638-04-de9c41e6aea0.avif",
+        "listing-thumbs/mubawab-8457638-05-e3e41428ffcb.avif",
+        "listing-thumbs/mubawab-8457638-06-68b96075243a.avif",
+        "listing-thumbs/mubawab-8457638-07-3dff5d2f5660.avif"
+      ],
+      "photo_count": 7,
+      "amenity_keys": [
+        "terrace",
+        "elevator",
+        "parking",
+        "concierge"
+      ],
+      "published_at_ts": null,
+      "is_new": true,
+      "first_seen_at": "2026-12-16T15:44:18+00:00",
+      "price_label": "830 000 DH",
+      "surface_label": "34 m2",
+      "source_label": "Mubawab",
+      "area_anchor": "area-maarif",
+      "published_label": "",
+      "amenity_labels": [
+        "Terrasse",
+        "Ascenseur",
+        "Parking",
+        "Concierge"
+      ],
+      "default_sort_index": 0
+    },
     {
       "source": "mubawab",
       "source_name": "Mubawab Casablanca",
@@ -17,7 +67,7 @@
       "bathrooms_label": "1",
       "age_label": "",
       "summary": "375 000 DH Vend appartement à Oulfa. 2 belles chambres. Porte blindée... Oulfa, Casablanca 52m² 3 Pièces 2 Chambres 1 Salle de bain Terrasse Concierge Façade extérieure Salon Marocain Antenne parabolique Sécurité Port...",
-      "rank_in_source": 30,
+      "rank_in_source": 29,
       "source_listing_id": "8386669",
       "image_url": "listing-thumbs/mubawab-8386669-01-aaf9d8cacd3c.avif",
       "image_urls": [
@@ -51,9 +101,157 @@
         "Terrasse",
         "Concierge"
       ],
-      "default_sort_index": 0
+      "default_sort_index": 1
+    },
+    {
+      "source": "mubawab",
+      "source_name": "Mubawab Casablanca",
+      "source_page": "https://www.mubawab.ma/fr/st/casablanca/appartements-a-vendre",
+      "url": "https://www.mubawab.ma/fr/pa/8234647/appartement-en-vente-%C3%A0-oasis-3-pi%C3%A8ces-ascenseur-et-garage",
+      "title": "Appartement en vente à Oasis. 3 pièces. Ascenseur et garage",
+      "price_mad": 941700,
+      "surface_m2": 43,
+      "location_text": "Oasis, Casablanca",
+      "area_guess": "L'Oasis",
+      "rooms_label": "3",
+      "bedrooms_label": "2",
+      "bathrooms_label": "1",
+      "age_label": "",
+      "summary": "941 700 DH Appartement en vente à Oasis. 3 pièces. Ascenseur et garage Oasis, Casablanca 43m² 3 Pièces Terrasse Garage Ascenseur Concierge Sécurité Faites une belle affaire en achetant cet appartement. 2 chambres, 1 s...",
+      "rank_in_source": 31,
+      "source_listing_id": "8234647",
+      "image_url": "listing-thumbs/mubawab-8234647-01-673b26bc54ae.avif",
+      "image_urls": [
+        "listing-thumbs/mubawab-8234647-01-673b26bc54ae.avif",
+        "listing-thumbs/mubawab-8234647-02-378737e8d39b.avif"
+      ],
+      "photo_count": 2,
+      "amenity_keys": [
+        "terrace",
+        "elevator",
+        "parking",
+        "concierge"
+      ],
+      "published_at_ts": null,
+      "is_new": false,
+      "first_seen_at": "2026-07-16T07:41:52+00:00",
+      "price_label": "941 700 DH",
+      "surface_label": "43 m2",
+      "source_label": "Mubawab",
+      "area_anchor": "area-loasis",
+      "published_label": "",
+      "amenity_labels": [
+        "Terrasse",
+        "Ascenseur",
+        "Parking",
+        "Concierge"
+      ],
+      "default_sort_index": 2
+    },
+    {
+      "source": "mubawab",
+      "source_name": "Mubawab Casablanca",
+      "source_page": "https://www.mubawab.ma/fr/st/casablanca/appartements-a-vendre",
+      "url": "https://www.mubawab.ma/fr/a/8139805/studio-premium-%C3%A0-saisir",
+      "title": "Studio premium à saisir",
+      "price_mad": 950000,
+      "surface_m2": 49,
+      "location_text": "Anfa, Casablanca",
+      "area_guess": "Anfa",
+      "rooms_label": "1",
+      "bedrooms_label": "1",
+      "bathrooms_label": "1",
+      "age_label": "",
+      "summary": "950 000 DH Studio premium à saisir Anfa, Casablanca Baisse du prix 150 000 DH 49m² 1 Pièce 1 Ch. 1 Salle de bain Terrasse Garage Ascenseur Meublé Salon européen Antenne parabolique Climatisation Chauffage central Sécu...",
+      "rank_in_source": 2,
+      "source_listing_id": "8139805",
+      "image_url": "listing-thumbs/mubawab-8139805-01-a53932e294ea.avif",
+      "image_urls": [
+        "listing-thumbs/mubawab-8139805-01-a53932e294ea.avif",
+        "listing-thumbs/mubawab-8139805-02-f81a8a24b821.avif",
+        "listing-thumbs/mubawab-8139805-03-28da7c45eff3.avif",
+        "listing-thumbs/mubawab-8139805-04-50bc44c4948a.avif",
+        "listing-thumbs/mubawab-8139805-05-5e72c56fc7a4.avif",
+        "listing-thumbs/mubawab-8139805-06-ef274917621a.avif",
+        "listing-thumbs/mubawab-8139805-07-0a4dfdc249d1.avif",
+        "listing-thumbs/mubawab-8139805-08-ecabf1de25b9.avif"
+      ],
+      "photo_count": 8,
+      "amenity_keys": [
+        "terrace",
+        "balcony",
+        "elevator",
+        "parking",
+        "furnished"
+      ],
+      "published_at_ts": null,
+      "is_new": false,
+      "first_seen_at": "2026-07-23T22:21:25+00:00",
+      "price_label": "950 000 DH",
+      "surface_label": "49 m2",
+      "source_label": "Mubawab",
+      "area_anchor": "area-anfa",
+      "published_label": "",
+      "amenity_labels": [
+        "Terrasse",
+        "Balcon",
+        "Ascenseur",
+        "Parking",
+        "Meuble"
+      ],
+      "default_sort_index": 3
     }
   ],
-  "new_matches": [],
+  "new_matches": [
+    {
+      "source": "mubawab",
+      "source_name": "Mubawab Casablanca",
+      "source_page": "https://www.mubawab.ma/fr/st/casablanca/appartements-a-vendre",
+      "url": "https://www.mubawab.ma/fr/a/8457638/superbe-appartement-%C3%A0-vendre-%C3%A0-ma%C3%A2rif-superficie-34-m%C2%B2-porte-blind%C3%A9e-et-parabole",
+      "title": "Superbe appartement à vendre à Maârif. Superficie 34 m². Por...",
+      "price_mad": 830000,
+      "surface_m2": 34,
+      "location_text": "Maârif, Casablanca",
+      "area_guess": "Maarif",
+      "rooms_label": "1",
+      "bedrooms_label": "1",
+      "bathrooms_label": "1",
+      "age_label": "",
+      "summary": "830 000 DH Superbe appartement à vendre à Maârif. Superficie 34 m². Por... Maârif, Casablanca 34m² 1 Pièce 1 Ch. 1 Salle de bain Jardin Terrasse Garage Ascenseur Concierge Chambre rangement Façade extérieure Salon eur...",
+      "rank_in_source": 20,
+      "source_listing_id": "8457638",
+      "image_url": "listing-thumbs/mubawab-8457638-01-f4424ab801bb.avif",
+      "image_urls": [
+        "listing-thumbs/mubawab-8457638-01-f4424ab801bb.avif",
+        "listing-thumbs/mubawab-8457638-02-ba6023cb694d.avif",
+        "listing-thumbs/mubawab-8457638-03-ecaada081df9.avif",
+        "listing-thumbs/mubawab-8457638-04-de9c41e6aea0.avif",
+        "listing-thumbs/mubawab-8457638-05-e3e41428ffcb.avif",
+        "listing-thumbs/mubawab-8457638-06-68b96075243a.avif",
+        "listing-thumbs/mubawab-8457638-07-3dff5d2f5660.avif"
+      ],
+      "photo_count": 7,
+      "amenity_keys": [
+        "terrace",
+        "elevator",
+        "parking",
+        "concierge"
+      ],
+      "published_at_ts": null,
+      "is_new": true,
+      "first_seen_at": "2026-12-16T15:44:18+00:00",
+      "price_label": "830 000 DH",
+      "surface_label": "34 m2",
+      "source_label": "Mubawab",
+      "area_anchor": "area-maarif",
+      "published_label": "",
+      "amenity_labels": [
+        "Terrasse",
+        "Ascenseur",
+        "Parking",
+        "Concierge"
+      ]
+    }
+  ],
   "bootstrapped": false
 }
