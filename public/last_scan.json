@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T13:38:14+00:00",
+  "generated_at": "2026-12-20T18:05:39+00:00",
   "all_listings_count": 73,
   "matches": [
     {
@@ -52,6 +52,60 @@
         "Concierge"
       ],
       "default_sort_index": 0
+    },
+    {
+      "source": "mubawab",
+      "source_name": "Mubawab Casablanca",
+      "source_page": "https://www.mubawab.ma/fr/st/casablanca/appartements-a-vendre",
+      "url": "https://www.mubawab.ma/fr/a/8098777/studio-neuf-sans-vis-%C3%A0-vis-%C3%A0-la-ferme-bretonne",
+      "title": "Studio neuf sans vis à vis à la Ferme bretonne",
+      "price_mad": 905000,
+      "surface_m2": 42,
+      "location_text": "Ferme Bretonne (Hay Arraha), Casablanca",
+      "area_guess": "Ferme Bretonne",
+      "rooms_label": "2",
+      "bedrooms_label": "1",
+      "bathrooms_label": "1",
+      "age_label": "",
+      "summary": "905 000 DH Studio neuf sans vis à vis à la Ferme bretonne Ferme Bretonne (Hay Arraha), Casablanca 42m² 2 Pièces 1 Ch. 1 Salle de bain Terrasse Garage Ascenseur Concierge Chambre rangement Façade extérieure Salon europ...",
+      "rank_in_source": 6,
+      "source_listing_id": "8098777",
+      "image_url": "listing-thumbs/mubawab-8098777-01-e11105076de1.avif",
+      "image_urls": [
+        "listing-thumbs/mubawab-8098777-01-e11105076de1.avif",
+        "listing-thumbs/mubawab-8098777-02-e310a937f65d.avif",
+        "listing-thumbs/mubawab-8098777-03-b2a145d9c41c.avif",
+        "listing-thumbs/mubawab-8098777-04-ed0981a0b253.avif",
+        "listing-thumbs/mubawab-8098777-05-3e3fc4ef8bb2.avif",
+        "listing-thumbs/mubawab-8098777-06-9f0a8443fac6.avif",
+        "listing-thumbs/mubawab-8098777-07-12283d808044.avif",
+        "listing-thumbs/mubawab-8098777-08-2374985b7e13.avif",
+        "listing-thumbs/mubawab-8098777-09-568dba69bab8.avif"
+      ],
+      "photo_count": 9,
+      "amenity_keys": [
+        "terrace",
+        "elevator",
+        "parking",
+        "concierge",
+        "new_project"
+      ],
+      "published_at_ts": null,
+      "is_new": false,
+      "first_seen_at": "2026-12-12T19:24:01+00:00",
+      "price_label": "905 000 DH",
+      "surface_label": "42 m2",
+      "source_label": "Mubawab",
+      "area_anchor": "area-ferme-bretonne",
+      "published_label": "",
+      "amenity_labels": [
+        "Terrasse",
+        "Ascenseur",
+        "Parking",
+        "Concierge",
+        "Neuf"
+      ],
+      "default_sort_index": 1
     }
   ],
   "new_matches": [],
