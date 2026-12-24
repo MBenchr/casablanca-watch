@@ -1,7 +1,57 @@
 {
-  "generated_at": "2026-12-24T11:06:11+00:00",
+  "generated_at": "2026-12-24T17:52:08+00:00",
   "all_listings_count": 73,
-  "matches": [],
+  "matches": [
+    {
+      "source": "mubawab",
+      "source_name": "Mubawab Casablanca",
+      "source_page": "https://www.mubawab.ma/fr/st/casablanca/appartements-a-vendre",
+      "url": "https://www.mubawab.ma/fr/a/8457638/superbe-appartement-%C3%A0-vendre-%C3%A0-ma%C3%A2rif-superficie-34-m%C2%B2-porte-blind%C3%A9e-et-parabole",
+      "title": "Superbe appartement à vendre à Maârif. Superficie 34 m². Por...",
+      "price_mad": 830000,
+      "surface_m2": 34,
+      "location_text": "Maârif, Casablanca",
+      "area_guess": "Maarif",
+      "rooms_label": "1",
+      "bedrooms_label": "1",
+      "bathrooms_label": "1",
+      "age_label": "",
+      "summary": "830 000 DH Superbe appartement à vendre à Maârif. Superficie 34 m². Por... Maârif, Casablanca 34m² 1 Pièce 1 Ch. 1 Salle de bain Jardin Terrasse Garage Ascenseur Concierge Chambre rangement Façade extérieure Salon eur...",
+      "rank_in_source": 25,
+      "source_listing_id": "8457638",
+      "image_url": "listing-thumbs/mubawab-8457638-01-f4424ab801bb.avif",
+      "image_urls": [
+        "listing-thumbs/mubawab-8457638-01-f4424ab801bb.avif",
+        "listing-thumbs/mubawab-8457638-02-ba6023cb694d.avif",
+        "listing-thumbs/mubawab-8457638-03-ecaada081df9.avif",
+        "listing-thumbs/mubawab-8457638-04-de9c41e6aea0.avif",
+        "listing-thumbs/mubawab-8457638-05-e3e41428ffcb.avif",
+        "listing-thumbs/mubawab-8457638-06-68b96075243a.avif",
+        "listing-thumbs/mubawab-8457638-07-3dff5d2f5660.avif"
+      ],
+      "photo_count": 7,
+      "amenity_keys": [
+        "terrace",
+        "elevator",
+        "parking",
+        "concierge"
+      ],
+      "published_at_ts": null,
+      "is_new": false,
+      "first_seen_at": "2026-12-16T15:44:18+00:00",
+      "price_label": "830 000 DH",
+      "surface_label": "34 m2",
+      "source_label": "Mubawab",
+      "area_anchor": "area-maarif",
+      "published_label": "",
+      "amenity_labels": [
+        "Terrasse",
+        "Ascenseur",
+        "Parking",
+        "Concierge"
+      ]
+    }
+  ],
   "new_matches": [],
   "bootstrapped": false
 }
