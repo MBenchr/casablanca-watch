@@ -1,7 +1,114 @@
 {
-  "generated_at": "2026-12-28T19:39:14+00:00",
+  "generated_at": "2026-12-29T02:43:03+00:00",
   "all_listings_count": 73,
-  "matches": [],
-  "new_matches": [],
+  "matches": [
+    {
+      "source": "mubawab",
+      "source_name": "Mubawab Casablanca",
+      "source_page": "https://www.mubawab.ma/fr/st/casablanca/appartements-a-vendre",
+      "url": "https://www.mubawab.ma/fr/a/8458085/vente-studio-au-ma%C3%A2rif-33m2",
+      "title": "Vente studio au Maârif 33m2",
+      "price_mad": 895000,
+      "surface_m2": 33,
+      "location_text": "Maârif, Casablanca",
+      "area_guess": "Maarif",
+      "rooms_label": "2",
+      "bedrooms_label": "1",
+      "bathrooms_label": "1",
+      "age_label": "",
+      "summary": "895 000 DH Vente studio au Maârif 33m2 Maârif, Casablanca 33m² 2 Pièces 1 Ch. 1 Salle de bain Terrasse Garage Ascenseur Salon européen Climatisation Chauffage central Cuisine équipée situé au cœur du Maarif, à quelque...",
+      "rank_in_source": 11,
+      "source_listing_id": "8458085",
+      "image_url": "listing-thumbs/mubawab-8458085-01-021fe6f2b16c.avif",
+      "image_urls": [
+        "listing-thumbs/mubawab-8458085-01-021fe6f2b16c.avif",
+        "listing-thumbs/mubawab-8458085-02-b55aaf742b5a.avif",
+        "listing-thumbs/mubawab-8458085-03-c2f1b631a65c.avif",
+        "listing-thumbs/mubawab-8458085-04-7b4618b435d6.avif",
+        "listing-thumbs/mubawab-8458085-05-992f07166ee9.avif",
+        "listing-thumbs/mubawab-8458085-06-069f300a3627.avif",
+        "listing-thumbs/mubawab-8458085-07-25bccaf24ce8.avif",
+        "listing-thumbs/mubawab-8458085-08-d168a9bb0a4a.avif",
+        "listing-thumbs/mubawab-8458085-09-4fc4067db919.avif",
+        "listing-thumbs/mubawab-8458085-10-19a62a080d98.avif"
+      ],
+      "photo_count": 10,
+      "amenity_keys": [
+        "terrace",
+        "balcony",
+        "elevator",
+        "parking"
+      ],
+      "published_at_ts": null,
+      "is_new": true,
+      "first_seen_at": "2026-12-29T02:43:03+00:00",
+      "price_label": "895 000 DH",
+      "surface_label": "33 m2",
+      "source_label": "Mubawab",
+      "area_anchor": "area-maarif",
+      "published_label": "",
+      "amenity_labels": [
+        "Terrasse",
+        "Balcon",
+        "Ascenseur",
+        "Parking"
+      ],
+      "default_sort_index": 0
+    }
+  ],
+  "new_matches": [
+    {
+      "source": "mubawab",
+      "source_name": "Mubawab Casablanca",
+      "source_page": "https://www.mubawab.ma/fr/st/casablanca/appartements-a-vendre",
+      "url": "https://www.mubawab.ma/fr/a/8458085/vente-studio-au-ma%C3%A2rif-33m2",
+      "title": "Vente studio au Maârif 33m2",
+      "price_mad": 895000,
+      "surface_m2": 33,
+      "location_text": "Maârif, Casablanca",
+      "area_guess": "Maarif",
+      "rooms_label": "2",
+      "bedrooms_label": "1",
+      "bathrooms_label": "1",
+      "age_label": "",
+      "summary": "895 000 DH Vente studio au Maârif 33m2 Maârif, Casablanca 33m² 2 Pièces 1 Ch. 1 Salle de bain Terrasse Garage Ascenseur Salon européen Climatisation Chauffage central Cuisine équipée situé au cœur du Maarif, à quelque...",
+      "rank_in_source": 11,
+      "source_listing_id": "8458085",
+      "image_url": "listing-thumbs/mubawab-8458085-01-021fe6f2b16c.avif",
+      "image_urls": [
+        "listing-thumbs/mubawab-8458085-01-021fe6f2b16c.avif",
+        "listing-thumbs/mubawab-8458085-02-b55aaf742b5a.avif",
+        "listing-thumbs/mubawab-8458085-03-c2f1b631a65c.avif",
+        "listing-thumbs/mubawab-8458085-04-7b4618b435d6.avif",
+        "listing-thumbs/mubawab-8458085-05-992f07166ee9.avif",
+        "listing-thumbs/mubawab-8458085-06-069f300a3627.avif",
+        "listing-thumbs/mubawab-8458085-07-25bccaf24ce8.avif",
+        "listing-thumbs/mubawab-8458085-08-d168a9bb0a4a.avif",
+        "listing-thumbs/mubawab-8458085-09-4fc4067db919.avif",
+        "listing-thumbs/mubawab-8458085-10-19a62a080d98.avif"
+      ],
+      "photo_count": 10,
+      "amenity_keys": [
+        "terrace",
+        "balcony",
+        "elevator",
+        "parking"
+      ],
+      "published_at_ts": null,
+      "is_new": true,
+      "first_seen_at": "2026-12-29T02:43:03+00:00",
+      "price_label": "895 000 DH",
+      "surface_label": "33 m2",
+      "source_label": "Mubawab",
+      "area_anchor": "area-maarif",
+      "published_label": "",
+      "amenity_labels": [
+        "Terrasse",
+        "Balcon",
+        "Ascenseur",
+        "Parking"
+      ]
+    }
+  ],
   "bootstrapped": false
 }
