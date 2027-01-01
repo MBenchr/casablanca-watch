@@ -1,7 +1,535 @@
 {
-  "generated_at": "2026-12-31T21:40:04+00:00",
+  "generated_at": "2027-01-01T02:20:48+00:00",
   "all_listings_count": 73,
-  "matches": [],
-  "new_matches": [],
+  "matches": [
+    {
+      "source": "marocannonces",
+      "source_name": "MarocAnnonces Casablanca page 1",
+      "source_page": "https://www.marocannonces.com/maroc/vente-appartements-casablanca-b315-t563.html?pge=1",
+      "url": "https://www.marocannonces.com/maroc/categorie/315/Appartements/annonce/10517588/A-vendre-Appartement.html",
+      "title": "A vendre Appartement",
+      "price_mad": 280000,
+      "surface_m2": 59,
+      "location_text": "Casablanca / Sidi Maarouf",
+      "area_guess": "Sidi Maarouf",
+      "rooms_label": "",
+      "bedrooms_label": "2",
+      "bathrooms_label": "",
+      "age_label": "30 Déc 17:45",
+      "summary": "280 000 DH Casablanca / Sidi Maarouf Annonces Maroc | MarocAnnonces.com Mes Favoris Connexion Inscription FAQ Contact Maroc Annonces.com Accueil Emploi Auto-moto Immobilier Multi services Ventes diverses Multimédia Bo...",
+      "rank_in_source": 3,
+      "source_listing_id": "10517588",
+      "image_url": "listing-thumbs/marocannonces-10517588-01-064c9b345103.jpg",
+      "image_urls": [
+        "listing-thumbs/marocannonces-10517588-01-064c9b345103.jpg"
+      ],
+      "photo_count": 1,
+      "amenity_keys": [
+        "new_project"
+      ],
+      "published_at_ts": 1798652700,
+      "is_new": true,
+      "first_seen_at": "2027-01-01T02:20:48+00:00",
+      "price_label": "280 000 DH",
+      "surface_label": "59 m2",
+      "source_label": "MarocAnnonces",
+      "area_anchor": "area-sidi-maarouf",
+      "published_label": "30 Déc 17:45",
+      "amenity_labels": [
+        "Neuf"
+      ],
+      "default_sort_index": 0
+    },
+    {
+      "source": "marocannonces",
+      "source_name": "MarocAnnonces Casablanca page 1",
+      "source_page": "https://www.marocannonces.com/maroc/vente-appartements-casablanca-b315-t563.html?pge=1",
+      "url": "https://www.marocannonces.com/maroc/categorie/315/Appartements/annonce/10397483/Appartement-a-vendre-sur-palmier.html",
+      "title": "Appartement a vendre sur palmier",
+      "price_mad": 950000,
+      "surface_m2": 59,
+      "location_text": "Casablanca / Palmier",
+      "area_guess": "Palmier",
+      "rooms_label": "",
+      "bedrooms_label": "2",
+      "bathrooms_label": "",
+      "age_label": "23 Déc 21:59",
+      "summary": "Casablanca / Palmier Annonces Maroc | MarocAnnonces.com Mes Favoris Connexion Inscription FAQ Contact Maroc Annonces.com Accueil Emploi Auto-moto Immobilier Multi services Ventes diverses Multimédia Boutiques Recruteu...",
+      "rank_in_source": 16,
+      "source_listing_id": "10397483",
+      "image_url": "listing-thumbs/marocannonces-10397483-01-c41f54ed9715.jpg",
+      "image_urls": [
+        "listing-thumbs/marocannonces-10397483-01-c41f54ed9715.jpg"
+      ],
+      "photo_count": 1,
+      "amenity_keys": [
+        "new_project"
+      ],
+      "published_at_ts": 1798063140,
+      "is_new": false,
+      "first_seen_at": "2026-07-28T21:50:30+00:00",
+      "price_label": "950 000 DH",
+      "surface_label": "59 m2",
+      "source_label": "MarocAnnonces",
+      "area_anchor": "area-palmier",
+      "published_label": "23 Déc 21:59",
+      "amenity_labels": [
+        "Neuf"
+      ],
+      "default_sort_index": 1
+    },
+    {
+      "source": "marocannonces",
+      "source_name": "MarocAnnonces Casablanca page 2",
+      "source_page": "https://www.marocannonces.com/maroc/vente-appartements-casablanca-b315-t563.html?pge=2",
+      "url": "https://www.marocannonces.com/maroc/categorie/315/Appartements/annonce/10512501/Appartement-a-vendre.html",
+      "title": "Appartement a vendre",
+      "price_mad": 280000,
+      "surface_m2": 59,
+      "location_text": "Casablanca / Sidi Maarouf",
+      "area_guess": "Sidi Maarouf",
+      "rooms_label": "",
+      "bedrooms_label": "2",
+      "bathrooms_label": "",
+      "age_label": "21 Déc 15:16",
+      "summary": "280 000 DH Casablanca / Sidi Maarouf Annonces Maroc | MarocAnnonces.com Mes Favoris Connexion Inscription FAQ Contact Maroc Annonces.com Accueil Emploi Auto-moto Immobilier Multi services Ventes diverses Multimédia Bo...",
+      "rank_in_source": 6,
+      "source_listing_id": "10512501",
+      "image_url": "listing-thumbs/marocannonces-10512501-01-064c9b345103.jpg",
+      "image_urls": [
+        "listing-thumbs/marocannonces-10512501-01-064c9b345103.jpg"
+      ],
+      "photo_count": 1,
+      "amenity_keys": [
+        "new_project"
+      ],
+      "published_at_ts": 1797866160,
+      "is_new": true,
+      "first_seen_at": "2027-01-01T02:20:48+00:00",
+      "price_label": "280 000 DH",
+      "surface_label": "59 m2",
+      "source_label": "MarocAnnonces",
+      "area_anchor": "area-sidi-maarouf",
+      "published_label": "21 Déc 15:16",
+      "amenity_labels": [
+        "Neuf"
+      ],
+      "default_sort_index": 2
+    },
+    {
+      "source": "marocannonces",
+      "source_name": "MarocAnnonces Casablanca page 2",
+      "source_page": "https://www.marocannonces.com/maroc/vente-appartements-casablanca-b315-t563.html?pge=2",
+      "url": "https://www.marocannonces.com/maroc/categorie/315/Appartements/annonce/10511536/شقة-في-الالفة.html",
+      "title": "شقة في الالفة",
+      "price_mad": 570000,
+      "surface_m2": 59,
+      "location_text": "Casablanca / Oulfa",
+      "area_guess": "El Oulfa",
+      "rooms_label": "",
+      "bedrooms_label": "2",
+      "bathrooms_label": "",
+      "age_label": "19 Déc 15:16",
+      "summary": "570 000 DH Casablanca / Oulfa Annonces Maroc | MarocAnnonces.com Mes Favoris Connexion Inscription FAQ Contact Maroc Annonces.com Accueil Emploi Auto-moto Immobilier Multi services Ventes diverses Multimédia Boutiques...",
+      "rank_in_source": 9,
+      "source_listing_id": "10511536",
+      "image_url": "listing-thumbs/marocannonces-10511536-01-064c9b345103.jpg",
+      "image_urls": [
+        "listing-thumbs/marocannonces-10511536-01-064c9b345103.jpg"
+      ],
+      "photo_count": 1,
+      "amenity_keys": [
+        "new_project"
+      ],
+      "published_at_ts": 1797693360,
+      "is_new": true,
+      "first_seen_at": "2027-01-01T02:20:48+00:00",
+      "price_label": "570 000 DH",
+      "surface_label": "59 m2",
+      "source_label": "MarocAnnonces",
+      "area_anchor": "area-el-oulfa",
+      "published_label": "19 Déc 15:16",
+      "amenity_labels": [
+        "Neuf"
+      ],
+      "default_sort_index": 3
+    },
+    {
+      "source": "marocannonces",
+      "source_name": "MarocAnnonces Casablanca page 2",
+      "source_page": "https://www.marocannonces.com/maroc/vente-appartements-casablanca-b315-t563.html?pge=2",
+      "url": "https://www.marocannonces.com/maroc/categorie/315/Appartements/annonce/10482255/Appartement-à-vendre-220m²-quartier-des-hopitaux.html",
+      "title": "Appartement à vendre 220m² quartier des hopitaux",
+      "price_mad": 950000,
+      "surface_m2": 59,
+      "location_text": "Casablanca / Hôpitaux",
+      "area_guess": "Les Hôpitaux",
+      "rooms_label": "",
+      "bedrooms_label": "2",
+      "bathrooms_label": "",
+      "age_label": "19 Déc 10:10",
+      "summary": "Casablanca / Hôpitaux Annonces Maroc | MarocAnnonces.com Mes Favoris Connexion Inscription FAQ Contact Maroc Annonces.com Accueil Emploi Auto-moto Immobilier Multi services Ventes diverses Multimédia Boutiques Recrute...",
+      "rank_in_source": 12,
+      "source_listing_id": "10482255",
+      "image_url": "listing-thumbs/marocannonces-10482255-01-2e4720918e02.jpg",
+      "image_urls": [
+        "listing-thumbs/marocannonces-10482255-01-2e4720918e02.jpg"
+      ],
+      "photo_count": 1,
+      "amenity_keys": [
+        "new_project"
+      ],
+      "published_at_ts": 1797675000,
+      "is_new": true,
+      "first_seen_at": "2027-01-01T02:20:48+00:00",
+      "price_label": "950 000 DH",
+      "surface_label": "59 m2",
+      "source_label": "MarocAnnonces",
+      "area_anchor": "area-les-hopitaux",
+      "published_label": "19 Déc 10:10",
+      "amenity_labels": [
+        "Neuf"
+      ],
+      "default_sort_index": 4
+    },
+    {
+      "source": "marocannonces",
+      "source_name": "MarocAnnonces Casablanca page 2",
+      "source_page": "https://www.marocannonces.com/maroc/vente-appartements-casablanca-b315-t563.html?pge=2",
+      "url": "https://www.marocannonces.com/maroc/categorie/315/Appartements/annonce/10456518/Appartement-118-m²-à-vendre-sur-Maarif.html",
+      "title": "Appartement 118 m² à vendre sur Maarif",
+      "price_mad": 950000,
+      "surface_m2": 59,
+      "location_text": "Casablanca / Maarif",
+      "area_guess": "Maarif",
+      "rooms_label": "",
+      "bedrooms_label": "2",
+      "bathrooms_label": "",
+      "age_label": "19 Déc 10:10",
+      "summary": "Casablanca / Maarif Annonces Maroc | MarocAnnonces.com Mes Favoris Connexion Inscription FAQ Contact Maroc Annonces.com Accueil Emploi Auto-moto Immobilier Multi services Ventes diverses Multimédia Boutiques Recruteur...",
+      "rank_in_source": 13,
+      "source_listing_id": "10456518",
+      "image_url": "listing-thumbs/marocannonces-10456518-01-85f3247bd16c.jpg",
+      "image_urls": [
+        "listing-thumbs/marocannonces-10456518-01-85f3247bd16c.jpg"
+      ],
+      "photo_count": 1,
+      "amenity_keys": [
+        "new_project"
+      ],
+      "published_at_ts": 1797675000,
+      "is_new": true,
+      "first_seen_at": "2027-01-01T02:20:48+00:00",
+      "price_label": "950 000 DH",
+      "surface_label": "59 m2",
+      "source_label": "MarocAnnonces",
+      "area_anchor": "area-maarif",
+      "published_label": "19 Déc 10:10",
+      "amenity_labels": [
+        "Neuf"
+      ],
+      "default_sort_index": 5
+    },
+    {
+      "source": "marocannonces",
+      "source_name": "MarocAnnonces Casablanca page 2",
+      "source_page": "https://www.marocannonces.com/maroc/vente-appartements-casablanca-b315-t563.html?pge=2",
+      "url": "https://www.marocannonces.com/maroc/categorie/315/Appartements/annonce/10482250/Appartement-126m²-sur-MAARIF-1er-étage.html",
+      "title": "Appartement 126m² sur MAARIF 1er étage",
+      "price_mad": 950000,
+      "surface_m2": 59,
+      "location_text": "Casablanca / Maarif",
+      "area_guess": "Maarif",
+      "rooms_label": "",
+      "bedrooms_label": "2",
+      "bathrooms_label": "",
+      "age_label": "19 Déc 10:10",
+      "summary": "Casablanca / Maarif Annonces Maroc | MarocAnnonces.com Mes Favoris Connexion Inscription FAQ Contact Maroc Annonces.com Accueil Emploi Auto-moto Immobilier Multi services Ventes diverses Multimédia Boutiques Recruteur...",
+      "rank_in_source": 14,
+      "source_listing_id": "10482250",
+      "image_url": "listing-thumbs/marocannonces-10482250-01-6064ed34bc8e.jpg",
+      "image_urls": [
+        "listing-thumbs/marocannonces-10482250-01-6064ed34bc8e.jpg"
+      ],
+      "photo_count": 1,
+      "amenity_keys": [
+        "new_project"
+      ],
+      "published_at_ts": 1797675000,
+      "is_new": true,
+      "first_seen_at": "2027-01-01T02:20:48+00:00",
+      "price_label": "950 000 DH",
+      "surface_label": "59 m2",
+      "source_label": "MarocAnnonces",
+      "area_anchor": "area-maarif",
+      "published_label": "19 Déc 10:10",
+      "amenity_labels": [
+        "Neuf"
+      ],
+      "default_sort_index": 6
+    },
+    {
+      "source": "marocannonces",
+      "source_name": "MarocAnnonces Casablanca page 2",
+      "source_page": "https://www.marocannonces.com/maroc/vente-appartements-casablanca-b315-t563.html?pge=2",
+      "url": "https://www.marocannonces.com/maroc/categorie/315/Appartements/annonce/10446299/Appartement-à-vendre-sur-Maarif.html",
+      "title": "Appartement à vendre sur Maarif",
+      "price_mad": 950000,
+      "surface_m2": 59,
+      "location_text": "Casablanca / Maarif",
+      "area_guess": "Maarif",
+      "rooms_label": "",
+      "bedrooms_label": "2",
+      "bathrooms_label": "",
+      "age_label": "19 Déc 10:10",
+      "summary": "Casablanca / Maarif Annonces Maroc | MarocAnnonces.com Mes Favoris Connexion Inscription FAQ Contact Maroc Annonces.com Accueil Emploi Auto-moto Immobilier Multi services Ventes diverses Multimédia Boutiques Recruteur...",
+      "rank_in_source": 15,
+      "source_listing_id": "10446299",
+      "image_url": "listing-thumbs/marocannonces-10446299-01-0cbcb8bbae4b.jpg",
+      "image_urls": [
+        "listing-thumbs/marocannonces-10446299-01-0cbcb8bbae4b.jpg"
+      ],
+      "photo_count": 1,
+      "amenity_keys": [
+        "new_project"
+      ],
+      "published_at_ts": 1797675000,
+      "is_new": false,
+      "first_seen_at": "2026-09-05T22:32:23+00:00",
+      "price_label": "950 000 DH",
+      "surface_label": "59 m2",
+      "source_label": "MarocAnnonces",
+      "area_anchor": "area-maarif",
+      "published_label": "19 Déc 10:10",
+      "amenity_labels": [
+        "Neuf"
+      ],
+      "default_sort_index": 7
+    }
+  ],
+  "new_matches": [
+    {
+      "source": "marocannonces",
+      "source_name": "MarocAnnonces Casablanca page 1",
+      "source_page": "https://www.marocannonces.com/maroc/vente-appartements-casablanca-b315-t563.html?pge=1",
+      "url": "https://www.marocannonces.com/maroc/categorie/315/Appartements/annonce/10517588/A-vendre-Appartement.html",
+      "title": "A vendre Appartement",
+      "price_mad": 280000,
+      "surface_m2": 59,
+      "location_text": "Casablanca / Sidi Maarouf",
+      "area_guess": "Sidi Maarouf",
+      "rooms_label": "",
+      "bedrooms_label": "2",
+      "bathrooms_label": "",
+      "age_label": "30 Déc 17:45",
+      "summary": "280 000 DH Casablanca / Sidi Maarouf Annonces Maroc | MarocAnnonces.com Mes Favoris Connexion Inscription FAQ Contact Maroc Annonces.com Accueil Emploi Auto-moto Immobilier Multi services Ventes diverses Multimédia Bo...",
+      "rank_in_source": 3,
+      "source_listing_id": "10517588",
+      "image_url": "listing-thumbs/marocannonces-10517588-01-064c9b345103.jpg",
+      "image_urls": [
+        "listing-thumbs/marocannonces-10517588-01-064c9b345103.jpg"
+      ],
+      "photo_count": 1,
+      "amenity_keys": [
+        "new_project"
+      ],
+      "published_at_ts": 1798652700,
+      "is_new": true,
+      "first_seen_at": "2027-01-01T02:20:48+00:00",
+      "price_label": "280 000 DH",
+      "surface_label": "59 m2",
+      "source_label": "MarocAnnonces",
+      "area_anchor": "area-sidi-maarouf",
+      "published_label": "30 Déc 17:45",
+      "amenity_labels": [
+        "Neuf"
+      ]
+    },
+    {
+      "source": "marocannonces",
+      "source_name": "MarocAnnonces Casablanca page 2",
+      "source_page": "https://www.marocannonces.com/maroc/vente-appartements-casablanca-b315-t563.html?pge=2",
+      "url": "https://www.marocannonces.com/maroc/categorie/315/Appartements/annonce/10512501/Appartement-a-vendre.html",
+      "title": "Appartement a vendre",
+      "price_mad": 280000,
+      "surface_m2": 59,
+      "location_text": "Casablanca / Sidi Maarouf",
+      "area_guess": "Sidi Maarouf",
+      "rooms_label": "",
+      "bedrooms_label": "2",
+      "bathrooms_label": "",
+      "age_label": "21 Déc 15:16",
+      "summary": "280 000 DH Casablanca / Sidi Maarouf Annonces Maroc | MarocAnnonces.com Mes Favoris Connexion Inscription FAQ Contact Maroc Annonces.com Accueil Emploi Auto-moto Immobilier Multi services Ventes diverses Multimédia Bo...",
+      "rank_in_source": 6,
+      "source_listing_id": "10512501",
+      "image_url": "listing-thumbs/marocannonces-10512501-01-064c9b345103.jpg",
+      "image_urls": [
+        "listing-thumbs/marocannonces-10512501-01-064c9b345103.jpg"
+      ],
+      "photo_count": 1,
+      "amenity_keys": [
+        "new_project"
+      ],
+      "published_at_ts": 1797866160,
+      "is_new": true,
+      "first_seen_at": "2027-01-01T02:20:48+00:00",
+      "price_label": "280 000 DH",
+      "surface_label": "59 m2",
+      "source_label": "MarocAnnonces",
+      "area_anchor": "area-sidi-maarouf",
+      "published_label": "21 Déc 15:16",
+      "amenity_labels": [
+        "Neuf"
+      ]
+    },
+    {
+      "source": "marocannonces",
+      "source_name": "MarocAnnonces Casablanca page 2",
+      "source_page": "https://www.marocannonces.com/maroc/vente-appartements-casablanca-b315-t563.html?pge=2",
+      "url": "https://www.marocannonces.com/maroc/categorie/315/Appartements/annonce/10511536/شقة-في-الالفة.html",
+      "title": "شقة في الالفة",
+      "price_mad": 570000,
+      "surface_m2": 59,
+      "location_text": "Casablanca / Oulfa",
+      "area_guess": "El Oulfa",
+      "rooms_label": "",
+      "bedrooms_label": "2",
+      "bathrooms_label": "",
+      "age_label": "19 Déc 15:16",
+      "summary": "570 000 DH Casablanca / Oulfa Annonces Maroc | MarocAnnonces.com Mes Favoris Connexion Inscription FAQ Contact Maroc Annonces.com Accueil Emploi Auto-moto Immobilier Multi services Ventes diverses Multimédia Boutiques...",
+      "rank_in_source": 9,
+      "source_listing_id": "10511536",
+      "image_url": "listing-thumbs/marocannonces-10511536-01-064c9b345103.jpg",
+      "image_urls": [
+        "listing-thumbs/marocannonces-10511536-01-064c9b345103.jpg"
+      ],
+      "photo_count": 1,
+      "amenity_keys": [
+        "new_project"
+      ],
+      "published_at_ts": 1797693360,
+      "is_new": true,
+      "first_seen_at": "2027-01-01T02:20:48+00:00",
+      "price_label": "570 000 DH",
+      "surface_label": "59 m2",
+      "source_label": "MarocAnnonces",
+      "area_anchor": "area-el-oulfa",
+      "published_label": "19 Déc 15:16",
+      "amenity_labels": [
+        "Neuf"
+      ]
+    },
+    {
+      "source": "marocannonces",
+      "source_name": "MarocAnnonces Casablanca page 2",
+      "source_page": "https://www.marocannonces.com/maroc/vente-appartements-casablanca-b315-t563.html?pge=2",
+      "url": "https://www.marocannonces.com/maroc/categorie/315/Appartements/annonce/10482255/Appartement-à-vendre-220m²-quartier-des-hopitaux.html",
+      "title": "Appartement à vendre 220m² quartier des hopitaux",
+      "price_mad": 950000,
+      "surface_m2": 59,
+      "location_text": "Casablanca / Hôpitaux",
+      "area_guess": "Les Hôpitaux",
+      "rooms_label": "",
+      "bedrooms_label": "2",
+      "bathrooms_label": "",
+      "age_label": "19 Déc 10:10",
+      "summary": "Casablanca / Hôpitaux Annonces Maroc | MarocAnnonces.com Mes Favoris Connexion Inscription FAQ Contact Maroc Annonces.com Accueil Emploi Auto-moto Immobilier Multi services Ventes diverses Multimédia Boutiques Recrute...",
+      "rank_in_source": 12,
+      "source_listing_id": "10482255",
+      "image_url": "listing-thumbs/marocannonces-10482255-01-2e4720918e02.jpg",
+      "image_urls": [
+        "listing-thumbs/marocannonces-10482255-01-2e4720918e02.jpg"
+      ],
+      "photo_count": 1,
+      "amenity_keys": [
+        "new_project"
+      ],
+      "published_at_ts": 1797675000,
+      "is_new": true,
+      "first_seen_at": "2027-01-01T02:20:48+00:00",
+      "price_label": "950 000 DH",
+      "surface_label": "59 m2",
+      "source_label": "MarocAnnonces",
+      "area_anchor": "area-les-hopitaux",
+      "published_label": "19 Déc 10:10",
+      "amenity_labels": [
+        "Neuf"
+      ]
+    },
+    {
+      "source": "marocannonces",
+      "source_name": "MarocAnnonces Casablanca page 2",
+      "source_page": "https://www.marocannonces.com/maroc/vente-appartements-casablanca-b315-t563.html?pge=2",
+      "url": "https://www.marocannonces.com/maroc/categorie/315/Appartements/annonce/10456518/Appartement-118-m²-à-vendre-sur-Maarif.html",
+      "title": "Appartement 118 m² à vendre sur Maarif",
+      "price_mad": 950000,
+      "surface_m2": 59,
+      "location_text": "Casablanca / Maarif",
+      "area_guess": "Maarif",
+      "rooms_label": "",
+      "bedrooms_label": "2",
+      "bathrooms_label": "",
+      "age_label": "19 Déc 10:10",
+      "summary": "Casablanca / Maarif Annonces Maroc | MarocAnnonces.com Mes Favoris Connexion Inscription FAQ Contact Maroc Annonces.com Accueil Emploi Auto-moto Immobilier Multi services Ventes diverses Multimédia Boutiques Recruteur...",
+      "rank_in_source": 13,
+      "source_listing_id": "10456518",
+      "image_url": "listing-thumbs/marocannonces-10456518-01-85f3247bd16c.jpg",
+      "image_urls": [
+        "listing-thumbs/marocannonces-10456518-01-85f3247bd16c.jpg"
+      ],
+      "photo_count": 1,
+      "amenity_keys": [
+        "new_project"
+      ],
+      "published_at_ts": 1797675000,
+      "is_new": true,
+      "first_seen_at": "2027-01-01T02:20:48+00:00",
+      "price_label": "950 000 DH",
+      "surface_label": "59 m2",
+      "source_label": "MarocAnnonces",
+      "area_anchor": "area-maarif",
+      "published_label": "19 Déc 10:10",
+      "amenity_labels": [
+        "Neuf"
+      ]
+    },
+    {
+      "source": "marocannonces",
+      "source_name": "MarocAnnonces Casablanca page 2",
+      "source_page": "https://www.marocannonces.com/maroc/vente-appartements-casablanca-b315-t563.html?pge=2",
+      "url": "https://www.marocannonces.com/maroc/categorie/315/Appartements/annonce/10482250/Appartement-126m²-sur-MAARIF-1er-étage.html",
+      "title": "Appartement 126m² sur MAARIF 1er étage",
+      "price_mad": 950000,
+      "surface_m2": 59,
+      "location_text": "Casablanca / Maarif",
+      "area_guess": "Maarif",
+      "rooms_label": "",
+      "bedrooms_label": "2",
+      "bathrooms_label": "",
+      "age_label": "19 Déc 10:10",
+      "summary": "Casablanca / Maarif Annonces Maroc | MarocAnnonces.com Mes Favoris Connexion Inscription FAQ Contact Maroc Annonces.com Accueil Emploi Auto-moto Immobilier Multi services Ventes diverses Multimédia Boutiques Recruteur...",
+      "rank_in_source": 14,
+      "source_listing_id": "10482250",
+      "image_url": "listing-thumbs/marocannonces-10482250-01-6064ed34bc8e.jpg",
+      "image_urls": [
+        "listing-thumbs/marocannonces-10482250-01-6064ed34bc8e.jpg"
+      ],
+      "photo_count": 1,
+      "amenity_keys": [
+        "new_project"
+      ],
+      "published_at_ts": 1797675000,
+      "is_new": true,
+      "first_seen_at": "2027-01-01T02:20:48+00:00",
+      "price_label": "950 000 DH",
+      "surface_label": "59 m2",
+      "source_label": "MarocAnnonces",
+      "area_anchor": "area-maarif",
+      "published_label": "19 Déc 10:10",
+      "amenity_labels": [
+        "Neuf"
+      ]
+    }
+  ],
   "bootstrapped": false
 }
